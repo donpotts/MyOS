@@ -5,12 +5,15 @@
 Free, source included, from **[Ask2App](https://ask2app.com)**.
 
 [![Request on Ask2App](https://img.shields.io/badge/Ask2App-Request%20MyOS%202027-0ea5e9?style=for-the-badge)](https://ask2app.com)
+[![Watch 4K Demo Reel](https://img.shields.io/badge/YouTube-4K%20Demo%20Reel-ef4444?style=for-the-badge&logo=youtube)](https://youtu.be/PnzTK9EVNY4)
 [![Architecture](https://img.shields.io/badge/Arch-x86__64%20%26%20ARM64-38bdf8?style=for-the-badge)](https://ask2app.com/showcase)
 [![Base](https://img.shields.io/badge/Base-AlmaLinux%2010%20bootc-0f172a?style=for-the-badge)](https://ask2app.com)
 
 ---
 
-## Live in VMware Workstation
+## Live in VMware Workstation (4K Demo Reel)
+
+> Watch the 4K live VMware Workstation walkthrough on YouTube: **[MyOS 2027 — Live in VMware Workstation (4K Demo Reel)](https://youtu.be/PnzTK9EVNY4)**
 
 MyOS 2027 boots directly into a unified **AG-UI & Automation Shell** (`http://localhost:5080`) with instant autologin, hardware detection, and local AI ready out of the box.
 
@@ -33,6 +36,14 @@ Run built-in system diagnostics or stream responses directly from local **Ollama
 | **Cluster & Mesh** | Podman 6, K3s (`v1.37+`), WireGuard | Single-command edge cluster and encrypted peer-to-peer container networking |
 | **Automation & IoT Bus** | NATS JetStream, Mosquitto MQTT, BlueZ | Event-driven messaging, telemetry, and hardware/beacon integration |
 | **Windows Subsystem** | Wine-Staging 11.22 WoW64, Wine-Mono, Wine-Gecko, VB6 Runtime | Run 64-bit & 32-bit Windows apps (Delphi VCL, WinForms, VB6) directly on Linux |
+| **Security & Governance** | LockBox-Compatible HITL, Immutable `bootc`, WireGuard | Human-in-the-loop approval gates, audit trails, and encrypted mesh networking |
+
+---
+
+## Security, LockBox Compatibility & Custom POP Configurations
+
+- **LockBox Compatible & Secure**: Designed for **LockBox** human-in-the-loop (HITL) approval gates, tool-interrupt governance, and auditable agent execution — combined with an immutable `bootc` root filesystem, SELinux enforcement, and encrypted WireGuard mesh networking.
+- **Custom Configurations with POP**: Tailor your OS build cleanly with **POP** custom configurations — define pre-baked models, runtime profiles, network/cluster policies, and domain-specific apps when requesting your build through Ask2App.
 
 ---
 
